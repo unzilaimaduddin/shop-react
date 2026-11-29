@@ -49,7 +49,15 @@ function Cart() {
       </div>
 
       <h2 className="cart-total">Total: ${totalPrice}</h2>
+
+            <div style={{ textAlign: "right" }}>
+        <Link className="add-btn checkout-link" to="/checkout">
+          Proceed to Checkout
+        </Link>
+      </div>
+      
     </div>
+    
   );
 }
 

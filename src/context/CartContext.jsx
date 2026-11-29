@@ -50,6 +50,10 @@ export function CartProvider({ children }) {
     setCart(cart.filter((item) => item.id !== id));
   }
 
+  function clearCart() {
+    setCart([]);
+  }
+
   const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
   const totalPrice = cart.reduce(
     (sum, item) => sum + item.price * item.quantity,
@@ -64,6 +68,7 @@ export function CartProvider({ children }) {
         increaseQty,
         decreaseQty,
         removeFromCart,
+        clearCart,
         totalItems,
         totalPrice,
       }}
